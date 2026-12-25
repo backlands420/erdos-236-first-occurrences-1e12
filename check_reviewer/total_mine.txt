@@ -1,0 +1,14 @@
+m=12 count=284034390
+m=13 count=102419439
+m=14 count=33974223
+m=15 count=10338137
+m=16 count=2872846
+m=17 count=728836
+m=18 count=168593
+m=19 count=35227
+m=20 count=6686
+m=21 count=1149
+m=22 count=195
+m=23 count=23
+m=24 count=4
+m=25 count=1
